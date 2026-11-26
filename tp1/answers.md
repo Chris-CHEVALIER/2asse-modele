@@ -12,21 +12,21 @@
 
 ## Étape 3 – Observer les registres
 
-**Q4.** Valeur de `rax` (ou de `rbx`) en hexadécimal après chaque instruction :
+**Q4.** Valeur de `rax` (ou de `rbx`) en hexadécimal, sur 16 chiffres, après chaque action :
 
-| Instruction | Registre | Valeur |
+| Action | Registre | Valeur |
 |---|---|---|
-| `mov rax, 0x1122334455667788` | `rax` | |
-| `mov al, 0x99` | `rax` | |
-| `mov ax, 0xBEEF` | `rax` | |
-| `mov eax, 0xCAFE` | `rax` | |
-| `neg rax` | `rax` | |
-| `mov rbx, -1` | `rbx` | |
-| `mov bl, 0` | `rbx` | |
+| 1. charger `0x1122334455667788` dans `rax` | `rax` | |
+| 2. écrire `0x99` dans `al` | `rax` | |
+| 3. écrire `0xBEEF` dans `ax` | `rax` | |
+| 4. écrire `0xCAFE` dans `eax` | `rax` | |
+| 5. remplacer `rax` par son opposé | `rax` | |
+| 6. charger −1 dans `rbx` | `rbx` | |
+| 7. écrire 0 dans `bl` | `rbx` | |
 
-**Q5.** Pourquoi `mov eax, 0xCAFE` change-t-il davantage de bits que `mov ax, 0xBEEF` ?
+**Q5.** Pourquoi écrire dans `eax` change-t-il davantage de bits qu'écrire dans `ax` ?
 
-**Q6.** Combien d'octets occupe l'instruction `mov rax, 0x1122334455667788` ? Comment l'avez-vous trouvé ?
+**Q6.** Combien d'octets occupe votre première instruction (le chargement de `0x1122334455667788`) ? Comment l'avez-vous trouvé ?
 
 ## Étape 4 – Les indicateurs
 
